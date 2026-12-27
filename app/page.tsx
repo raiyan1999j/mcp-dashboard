@@ -75,7 +75,7 @@ export default function Home() {
         <Gallery />
       </section>
 
-      <section className="section" id="timeline" style={{ background: "#f7f6f1" }}>
+      <section className="section section--sage" id="timeline">
         <SectionHeading eyebrow="The chapters that brought us here" title="Love Story Timeline" />
         <div className="timeline">
           {milestones.map((item) => <article className="timeline-item" key={item.title}>
@@ -125,10 +125,10 @@ export default function Home() {
           <img src="https://images.unsplash.com/photo-1524666041070-9f8766e9d4b8?auto=format&fit=crop&w=2000&q=80" alt="Aerial view of a countryside landscape" loading="lazy" />
           <div className="map-label"><MapPin size={17} /> Villa Tuscany · Italy</div>
         </div>
-        <div className="section" style={{ paddingTop: 55, paddingBottom: 55 }}>
+        <div className="section section--location-copy">
           <SectionHeading eyebrow="We saved you a seat" title="Join Us in Tuscany" />
           <p className="section-intro"><CalendarBlank size={14} /> Saturday, 19 June 2027 · Ceremony begins at 4:00 PM<br />Villa Tuscany, Tuscany, Italy</p>
-          <a className="rsvp-button" style={{ color: "var(--ink)", borderColor: "var(--line)" }} href="https://maps.google.com/?q=Tuscany+Italy" target="_blank" rel="noreferrer">Explore the location</a>
+          <a className="rsvp-button rsvp-button--dark" href="https://maps.google.com/?q=Tuscany+Italy" target="_blank" rel="noreferrer">Explore the location</a>
         </div>
       </section>
 
