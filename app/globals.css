@@ -113,3 +113,6 @@ img { display: block; max-width: 100%; }
  .footer-links { flex-wrap:wrap; }
 }
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; transition:none!important; } }
+.section--sage { background: #f7f6f1; }
+.section--location-copy { padding-top: 55px; padding-bottom: 55px; }
+.rsvp-button--dark { color: var(--ink); border-color: var(--line); }
