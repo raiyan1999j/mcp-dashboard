@@ -1,0 +1,1 @@
+Implement the complete wedding invitation homepage described in codeStructure, closely matching the uploaded Castella wedding homepage screenshot. Include all page sections, responsive styling, reusable components, and the interactive countdown/gallery/navigation behavior.
