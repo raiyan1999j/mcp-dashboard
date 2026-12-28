@@ -1,3 +1,5 @@
+"use client";
+
 import { Flower, Heart, Champagne, Cake, MapPin, CalendarBlank, Bird } from "@phosphor-icons/react";
 import SiteHeader from "@/components/SiteHeader";
 import Countdown from "@/components/Countdown";
