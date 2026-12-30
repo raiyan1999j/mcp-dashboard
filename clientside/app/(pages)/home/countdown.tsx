@@ -24,14 +24,17 @@ export default function Countdown() {
   }, []);
 
   return (
-    <div className="countdown" aria-label="Time remaining until the wedding">
+    <div className="mx-auto mt-10 flex max-w-[720px] justify-center gap-3 max-[700px]:gap-[5px]" aria-label="Time remaining until the wedding">
       {Object.entries(time).map(([label, value]) => (
-        <div className="countdown-item" key={label}>
-          <span className="countdown-number">{String(value).padStart(2, "0")}</span>
-          <span className="countdown-label">{label}</span>
+        <div className="w-28 border border-[var(--line)] bg-white/60 px-2 py-3.5 text-center max-[700px]:w-1/5 max-[700px]:px-0.5 max-[700px]:py-2.5" key={label}>
+          <span className="block font-[family-name:var(--font-display)] text-[34px] text-[var(--terracotta)] max-[700px]:text-[25px]">{String(value).padStart(2, "0")}</span>
+          <span className="mt-1 block text-[8px] uppercase tracking-[.17em] text-[var(--muted)] max-[700px]:text-[7px] max-[700px]:tracking-[.06em]">{label}</span>
         </div>
       ))}
-      <div className="countdown-item"><span className="countdown-number">♡</span><span className="countdown-label">Together</span></div>
+      <div className="w-28 border border-[var(--line)] bg-white/60 px-2 py-3.5 text-center max-[700px]:w-1/5 max-[700px]:px-0.5 max-[700px]:py-2.5">
+        <span className="block font-[family-name:var(--font-display)] text-[34px] text-[var(--terracotta)] max-[700px]:text-[25px]">♡</span>
+        <span className="mt-1 block text-[8px] uppercase tracking-[.17em] text-[var(--muted)] max-[700px]:text-[7px] max-[700px]:tracking-[.06em]">Together</span>
+      </div>
     </div>
   );
 }
