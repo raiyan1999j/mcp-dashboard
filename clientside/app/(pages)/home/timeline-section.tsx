@@ -12,15 +12,15 @@ const milestones = [
 
 export default function TimelineSection() {
   return (
-    <section className="section section--sage" id="timeline">
+    <section className="bg-[#f7f6f1] px-[6vw] py-[94px] text-center max-[700px]:py-[68px]" id="timeline">
       <SectionHeading eyebrow="The chapters that brought us here" title="Love Story Timeline" />
-      <div className="timeline">
+      <div className="mx-auto mt-12 grid max-w-[950px] grid-cols-4 gap-[26px] max-[700px]:grid-cols-2 max-[700px]:gap-x-[18px] max-[700px]:gap-y-[30px]">
         {milestones.map((item) => (
-          <article className="timeline-item" key={item.title}>
-            <div className="timeline-icon">{item.icon}</div>
-            <h3>{item.title}</h3>
-            <span className="eyebrow">{item.date}</span>
-            <p>{item.copy}</p>
+          <article key={item.title}>
+            <div className="mx-auto mb-[18px] grid h-[66px] w-[66px] place-items-center rounded-full border border-[var(--line)] text-[var(--terracotta)]">{item.icon}</div>
+            <h3 className="mb-2 font-[family-name:var(--font-display)] text-[17px] font-medium uppercase">{item.title}</h3>
+            <span className="text-[8px] uppercase tracking-[.25em] text-[var(--terracotta)]">{item.date}</span>
+            <p className="text-[9px] leading-[1.9] text-[var(--muted)]">{item.copy}</p>
           </article>
         ))}
       </div>
