@@ -12,7 +12,7 @@ import SiteFooter from "./home/site-footer";
 
 export default function HomePage() {
   return (
-    <main className="site-shell">
+    <main className="overflow-hidden">
       <SiteHeader />
       <HeroSection />
       <StorySection />
