@@ -4,6 +4,8 @@
   "packageManager": "pnpm@10.0.0",
   "scripts": {
     "dev": "turbo dev",
+    "dev:web": "pnpm --filter @mcp-dashboard/web dev",
+    "dev:server": "pnpm --filter @mcp-dashboard/server dev",
     "build": "turbo build",
     "lint": "turbo lint",
     "typecheck": "turbo typecheck"
