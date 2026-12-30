@@ -1,14 +1,14 @@
-import SiteHeader from "./site-header";
-import HeroSection from "./hero-section";
-import StorySection from "./story-section";
-import DateBanner from "./date-banner";
-import GallerySection from "./gallery-section";
-import TimelineSection from "./timeline-section";
-import PartySection from "./party-section";
-import RsvpSection from "./rsvp-section";
-import PartnersSection from "./partners-section";
-import LocationSection from "./location-section";
-import SiteFooter from "./site-footer";
+import SiteHeader from "./home/site-header";
+import HeroSection from "./home/hero-section";
+import StorySection from "./home/story-section";
+import DateBanner from "./home/date-banner";
+import GallerySection from "./home/gallery-section";
+import TimelineSection from "./home/timeline-section";
+import PartySection from "./home/party-section";
+import RsvpSection from "./home/rsvp-section";
+import PartnersSection from "./home/partners-section";
+import LocationSection from "./home/location-section";
+import SiteFooter from "./home/site-footer";
 
 export default function HomePage() {
   return (
