@@ -1,7 +1,7 @@
 "use client";
 
 import { Bird, Flower, Heart } from "@phosphor-icons/react";
-import SectionHeading from "../section-heading";
+import SectionHeading from "./section-heading";
 
 const milestones = [
   { title: "First Meeting", date: "A beautiful beginning", copy: "A chance encounter that turned an ordinary day into the start of our favorite story.", icon: <Bird size={27} /> },
