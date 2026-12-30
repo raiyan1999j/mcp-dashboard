@@ -1,47 +1,66 @@
 # MCP Dashboard
 
-A pnpm + Turborepo monorepo containing the Next.js web application and an Express API.
+A repository with two independent applications: a Next.js frontend and an Express.js backend.
 
 ## Repository structure
 
-- `apps/web`: Next.js App Router frontend.
-- `apps/server`: Express API and Prisma/PostgreSQL integration point.
-- `packages/ui`: shared UI package.
-- `packages/shared`: shared types and utilities.
-- `packages/config`: shared configuration.
-- `docs`: project documentation.
+```text
+mcp-dashboard/
+├── clientside/   # Next.js App Router frontend
+├── serverside/   # Express.js + Prisma + PostgreSQL backend
+├── README.md
+└── .gitignore
+```
 
 ## Requirements
 
 - Node.js 20+
-- pnpm 10+
+- pnpm
 
-## Getting started
+## Frontend
 
 ```bash
+cd clientside
 pnpm install
+cp .env.example .env.local
 pnpm dev
 ```
 
-The web app runs on port 3000 and the API runs on port 4000.
+The frontend runs at http://localhost:3000.
 
-Run one application:
+## Backend
 
 ```bash
-pnpm dev:web
-pnpm dev:server
+cd serverside
+pnpm install
+cp .env.example .env
 ```
 
-Copy each app's `.env.example` to `.env.local` (web) or `.env` (server) and adjust values as needed.
+Set your PostgreSQL connection string in `.env`, then run:
+
+```bash
+pnpm db:generate
+pnpm dev
+```
+
+The API runs at http://localhost:4000. Health check: `GET /api/health`.
+
+## Build and typecheck
+
+Run these commands separately from each application directory:
+
+```bash
+pnpm typecheck
+pnpm build
+```
 
 ## Database
 
-The Prisma schema is intentionally empty at this stage. No database models or migrations have been created. Add them only after the data model is agreed.
+The Prisma schema currently defines the PostgreSQL datasource but intentionally has no models or migrations. Database design will be added in a separate step.
 
-## Workspace commands
+## Architecture rules
 
-```bash
-pnpm build
-pnpm lint
-pnpm typecheck
-```
+- `clientside/` contains frontend code only.
+- `serverside/` contains API, business logic, validation, and database access.
+- The frontend communicates with the backend through HTTP APIs.
+- No shared workspace, shared package, or cross-application imports are used.
