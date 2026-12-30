@@ -16,8 +16,8 @@ export default function Gallery() {
     <>
       <div className="mx-auto mt-[42px] grid max-w-[940px] grid-cols-[1.4fr_.7fr_.7fr] grid-rows-[150px_150px] gap-3 max-[700px]:grid-cols-2 max-[700px]:grid-rows-[190px_130px_130px] max-[700px]:gap-2">
         {photos.map((photo, index) => (
-          <button className={`relative overflow-hidden border-0 bg-[#eee] p-0 text-left cursor-zoom-in ${index === 0 ? "row-span-2 max-[700px]:row-span-2" : ""} ${index === 3 ? "col-start-2 max-[700px]:col-auto" : ""}`} key={photo.src} onClick={() => setActive(index)} aria-label={`Open photo: ${photo.alt}`}>
-            <img className="h-full w-full object-cover transition-transform duration-600 hover:scale-[1.045]" src={photo.src} alt={photo.alt} loading="lazy" />
+          <button className={`relative cursor-zoom-in overflow-hidden border-0 bg-[#eee] p-0 text-left ${index === 0 ? "row-span-2 max-[700px]:row-span-2" : ""} ${index === 3 ? "col-start-2 max-[700px]:col-auto" : ""}`} key={photo.src} onClick={() => setActive(index)} aria-label={`Open photo: ${photo.alt}`}>
+            <img className="h-full w-full object-cover transition-transform duration-[600ms] hover:scale-[1.045]" src={photo.src} alt={photo.alt} loading="lazy" />
           </button>
         ))}
       </div>
