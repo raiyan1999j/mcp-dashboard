@@ -1,7 +1,7 @@
 "use client";
 
 import { Cake, Champagne, Flower, Heart } from "@phosphor-icons/react";
-import SectionHeading from "../section-heading";
+import SectionHeading from "./section-heading";
 
 const partners = [
   { title: "Invitations", kind: "Paper & print", src: "photo-1513201099705-a9746e1e201f" },
