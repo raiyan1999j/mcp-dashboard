@@ -1,7 +1,7 @@
 "use client";
 
-import Countdown from "../countdown";
-import SectionHeading from "../section-heading";
+import Countdown from "./countdown";
+import SectionHeading from "./section-heading";
 
 const storyImage = "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85";
 
