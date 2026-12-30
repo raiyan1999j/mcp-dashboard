@@ -1,7 +1,7 @@
 "use client";
 
 import { CalendarBlank, MapPin } from "@phosphor-icons/react";
-import SectionHeading from "../section-heading";
+import SectionHeading from "./section-heading";
 
 const mapImage = "https://images.unsplash.com/photo-1524666041070-9f8766e9d4b8?auto=format&fit=crop&w=2000&q=80";
 
