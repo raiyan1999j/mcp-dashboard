@@ -3,7 +3,7 @@ WORKDIR /app
 RUN corepack enable
 
 FROM base AS dependencies
-COPY package.json pnpm-lock.yaml* ./
+COPY package.json ./
 RUN pnpm install --no-frozen-lockfile
 
 FROM dependencies AS build
@@ -15,6 +15,5 @@ ENV NODE_ENV=production
 COPY --from=build /app/package.json ./
 COPY --from=build /app/node_modules ./node_modules
 COPY --from=build /app/.next ./.next
-COPY --from=build /app/public ./public
 EXPOSE 3000
 CMD ["pnpm", "start"]
