@@ -1,6 +1,6 @@
 "use client";
 
-import SectionHeading from "../section-heading";
+import SectionHeading from "./section-heading";
 
 const weddingParty = [
   { name: "Anna Smith", role: "Maid of Honour", src: "photo-1534528741775-53994a69daeb" },
