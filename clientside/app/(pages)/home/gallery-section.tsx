@@ -1,7 +1,7 @@
 "use client";
 
-import Gallery from "../gallery";
-import SectionHeading from "../section-heading";
+import Gallery from "./gallery";
+import SectionHeading from "./section-heading";
 
 export default function GallerySection() {
   return (
