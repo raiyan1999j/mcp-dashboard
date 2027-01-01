@@ -1,3 +1,5 @@
+"use client";
+
 import { UserPlus, UserCircle, SlidersHorizontal, PaperPlaneTilt, Heart } from "@phosphor-icons/react";
 
 const steps = [
